@@ -1,0 +1,16 @@
+﻿<Window x:Class="Uyutov_Project.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Список сотрудников" Height="400" Width="600">
+    <StackPanel>
+        <Button Content="Сортировать по отделу" Click="SortButton_Click" Margin="10"/>
+        <DataGrid x:Name="EmployeesDataGrid" AutoGenerateColumns="False" Margin="10">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Имя" Binding="{Binding FirstName}"/>
+                <DataGridTextColumn Header="Фамилия" Binding="{Binding LastName}"/>
+                <DataGridTextColumn Header="Должность" Binding="{Binding Position}"/>
+                <DataGridTextColumn Header="Отдел" Binding="{Binding Department}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </StackPanel>
+</Window>
